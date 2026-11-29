@@ -187,7 +187,7 @@ Every new service added to the lab must have a corresponding Uptime Kuma monitor
 
 - All lab services use NPM for SSL termination where applicable
 - SSH access to hosts uses key-based auth only — never propose password-based SSH
-- Cloudflare Access (Rule Group: Lab Users) gates all externally-exposed services
+- Every exposed service has Cloudflare Access or a built-in login, recorded in the Off-LAN access class (LAB-STANDARDS section 11; LAB-DEC-229 item 35).
 - Do not generate configs that expose any service directly to the internet without Cloudflare or VPN in front of it
 
 ---
