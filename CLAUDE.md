@@ -62,7 +62,7 @@ Do not dump bookmark titles, URLs, or page archives into chat to "check that it 
 | This guest | `ssh karakeep` after the Host block exists |
 | Web | `https://karakeep.yingson.com` → `192.168.30.33:3000` |
 | GitHub mirror | `github.com/j2seattle/karakeep` — Gitea push mirror, confirmed 2026-10-08. Push Gitea only. |
-| Tagging | OpenRouter `google/gemini-2.5-flash-lite` for text and images. Auto-tagging on for new saves (2026-10-12), summarization off, lowercase hyphens, 26 curated tags. Host rules on new bookmarks. Smart lists GitHub, Tools, Agents, Twitter. |
+| Tagging | OpenRouter `google/gemini-2.5-flash-lite` for text and images. Auto-tagging on for new saves (2026-10-12), summarization off, lowercase hyphens, 27 curated tags (live read 2026-11-29). Host rules on new bookmarks. Smart lists GitHub, Tools, Agents, Twitter. |
 
 
 ## Session-end gate

@@ -27,7 +27,7 @@ last_verified: 2026-11-01
 
 ## Now
 
-Karakeep 0.33.2 is up. Tailscale only, including the iOS app. Discord links are imported. Auto-tagging is on for new saves (2026-10-12), via OpenRouter `google/gemini-2.5-flash-lite` for text and images. Thinking is off. Summarization is off. Tag style is lowercase hyphens, and the 26 curated tags are still selected. An eight-item test that day stayed inside those tags, and the rest of the library was retagged the same day. 71 bookmarks still have an AI tag outside the 26. Host rules cover github, x/twitter, reddit, and youtube on new saves. Smart lists: GitHub, Tools, Agents, Twitter (`#x or #twitter`, 336). `C:\Users\thedu\.cursor\mcps\karakeep.env` is the Cursor key. `karakeep-openrouter.env` is the OpenRouter key. Do not print either. Publish by pushing Gitea `jason/karakeep`. GitHub follows that push.
+Karakeep 0.33.2 is up. Tailscale only, including the iOS app. Discord links are imported. Auto-tagging is on for new saves (2026-10-12), via OpenRouter `google/gemini-2.5-flash-lite` for text and images. Thinking is off. Summarization is off. Tag style is lowercase hyphens, and 27 curated tags are selected (live read 2026-11-29). An eight-item test that day stayed inside those tags, and the rest of the library was retagged the same day. 71 bookmarks still have an AI tag outside the 26. Host rules cover github, x/twitter, reddit, and youtube on new saves. Smart lists: GitHub, Tools, Agents, Twitter (`#x or #twitter`, 336). `C:\Users\thedu\.cursor\mcps\karakeep.env` is the Cursor key. `karakeep-openrouter.env` is the OpenRouter key. Do not print either. Publish by pushing Gitea `jason/karakeep`. GitHub follows that push.
 
 ## Do not
 

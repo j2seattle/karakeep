@@ -116,7 +116,7 @@ Settings live in `/etc/karakeep/karakeep.env` (names in ARCHITECTURE section 8).
 
 ## Tagging, rules, and lists
 
-AI Settings: auto-tagging on for new saves, lowercase hyphens, summarization off, Jason's 26 curated tags still selected. Text and image inference use OpenRouter `google/gemini-2.5-flash-lite`. Host rules for github, x/twitter, reddit, and youtube run on new bookmarks only. Smart lists **GitHub**, **Tools**, **Agents**, and **Twitter** (`#x or #twitter`) follow those tags. Eight items were retagged on 2026-10-12, then the rest of the library the same day. 844 bookmarks finished success. Do not run another library-wide retag unless Jason asks. Favourites, Archive, and highlights are chosen on each card.
+AI Settings: auto-tagging on for new saves, lowercase hyphens, summarization off, 27 curated tags selected (live read 2026-11-29). Text and image inference use OpenRouter `google/gemini-2.5-flash-lite`. Host rules for github, x/twitter, reddit, and youtube run on new bookmarks only. Smart lists **GitHub**, **Tools**, **Agents**, and **Twitter** (`#x or #twitter`) follow those tags. Eight items were retagged on 2026-10-12, then the rest of the library the same day. 844 bookmarks finished success. Do not run another library-wide retag unless Jason asks. Favourites, Archive, and highlights are chosen on each card.
 
 ## Check the version
 
