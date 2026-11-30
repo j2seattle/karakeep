@@ -29,6 +29,7 @@ All notable changes to **karakeep** are documented here. Prepend only.
 
 ## [Unreleased]
 
+- [OPS] **2026-11-30: ARCHITECTURE.md curated tag count set to 27 (sections 8 and 14) now that PR 1 is merged (YIN-545, DOC-04, J-157).** No decision.
 - [OPS] **2026-11-29: curated tag count settled at the live number (run 2026-11-29-round2, lane CREW, YIN-544).** A read of Karakeep user settings (`users.settings`, key not printed) returned 27 distinct `curatedTagIds`, so the 26 and 25 in CLAUDE.md, CURSOR.md and docs/RUNBOOK.md became 27. ARCHITECTURE.md still says 25 in PR 1 (`librarian/yin-544-705866`, unmerged); after Jason merges it, change 25 to 27 in sections 8 and 14 (review finding DOC-04). No decision.
 
 - [OPS] [agent-context] **2026-11-28: search plan prepared (run 2026-11-28-big-push, lane KNOW, Claude Code, `no decision`).** Jason's yes: LAB-DEC-217 (all three decisions) and LAB-DEC-219 (run tonight). Nothing changed on CT 136 (no restart, no setting): live check shows 0.35.0, four units active. Added `docs/LOCAL-EMBEDDINGS.md`, the bake-off scripts (`bakeoff-current-ranks.py`, `bakeoff-local-embeddings.py`, smoke test), the staged `switch-embeddings-local.sh` (not run) and the `search_filters.py` helper for the Library search box. Current OpenRouter model: expected bookmark in the top 3 for 5 of 5 (Semantic) and 4 of 5 (Hybrid) of five test queries. The local test is staged because ai-node was busy; CT 136 can reach ai-node port 11434 (checked).
