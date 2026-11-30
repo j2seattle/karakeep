@@ -3,7 +3,7 @@ title: Changelog — karakeep
 version: 0.1.0
 status: active
 last_edited_by: Claude Code
-last_edited_date: 2026-11-16
+last_edited_date: 2026-11-30
 parent: README.md
 children: []
 siblings: [ARCHITECTURE.md, CURSOR.md, CLAUDE.md]
@@ -29,6 +29,7 @@ All notable changes to **karakeep** are documented here. Prepend only.
 
 ## [Unreleased]
 
+- [OPS] **2026-11-30: old Meilisearch tarballs deleted (J-165 M2, Jason "J-165 yes").** Removed `pre-upgrade-1.54.3.tar.gz` (63 MB) and `pre-upgrade-1.56.0.tar.gz` (76 MB) from `/var/lib/meilisearch/` on CT 136; free on `/` 11.92 GB to 12.05 GB; karakeep-web, -workers, -browser and meilisearch active before and after, health 200. docs/UPGRADE-0.35.0.md corrected (it said 270 MB, live was 139 MB). No decision.
 - [OPS] **2026-11-30: ARCHITECTURE.md curated tag count set to 27 (sections 8 and 14) now that PR 1 is merged (YIN-545, DOC-04, J-157).** No decision.
 - [OPS] **2026-11-29: curated tag count settled at the live number (run 2026-11-29-round2, lane CREW, YIN-544).** A read of Karakeep user settings (`users.settings`, key not printed) returned 27 distinct `curatedTagIds`, so the 26 and 25 in CLAUDE.md, CURSOR.md and docs/RUNBOOK.md became 27. ARCHITECTURE.md still says 25 in PR 1 (`librarian/yin-544-705866`, unmerged); after Jason merges it, change 25 to 27 in sections 8 and 14 (review finding DOC-04). No decision.
 
